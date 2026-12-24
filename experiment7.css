@@ -3,8 +3,7 @@
     height: 200px;
     border: 2px solid gray;
     text-align: left;
-
-
+    justify-content: center;
 }
 h1{
     text-align: center;
@@ -12,7 +11,6 @@ h1{
 }
 h1 span {
     color: red;
-
 }
 div.inner a{
     display:inline-block;
